@@ -1,0 +1,7 @@
+0000000000000000000000000000000000000000 6c400a3d5f7ab1fa313608b18961848922ae1876 ssiza <152816148+ssiza@users.noreply.github.com> 1743988930 -0400	clone: from https://github.com/ssiza/lia-main-web.git
+6c400a3d5f7ab1fa313608b18961848922ae1876 5547d8d4cb89faeed5e837eeceba794233370e60 ssiza <152816148+ssiza@users.noreply.github.com> 1743989069 -0400	commit: This is a major update. New features have been added. Most updates are UI/UX related.
+5547d8d4cb89faeed5e837eeceba794233370e60 86dbad5c6f61245e137c459b8488205c9a9e88f9 ssiza <kesny_toussaint@student.uml.edu> 1777424322 -0400	merge origin/main: Fast-forward
+86dbad5c6f61245e137c459b8488205c9a9e88f9 e8643e372fa7f2c7c659f27aa10180a58f20e576 ssiza <kesny_toussaint@student.uml.edu> 1777425412 -0400	pull --ff-only origin main: Fast-forward
+e8643e372fa7f2c7c659f27aa10180a58f20e576 5a1b8360efe068d5267cc42deec3a362f707b972 ssiza <kesny_toussaint@student.uml.edu> 1777425412 -0400	merge updates: Merge made by the 'ort' strategy.
+5a1b8360efe068d5267cc42deec3a362f707b972 a1cd163a839a0fc0efe6a62063d213b5a7fe63f2 ssiza <kesny_toussaint@student.uml.edu> 1777425605 -0400	commit: Updated Footer component icons by replacing Instagram with Camera and Facebook with Users from lucide-react.
+a1cd163a839a0fc0efe6a62063d213b5a7fe63f2 da0c42541c84cc1afafe925eb50b9705c573b48c ssiza <kesny_toussaint@student.uml.edu> 1777426115 -0400	commit: Add react-icons dependency and update Footer component to use new icons for Instagram and Facebook
